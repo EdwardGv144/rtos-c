@@ -1,0 +1,9 @@
+cmake_minimum_required(VERSION 3.20)
+project(rtos_c_sim LANGUAGES C)
+
+set(CMAKE_C_STANDARD 11)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+set(CMAKE_C_EXTENSIONS OFF)
+
+add_executable(rtos_c_demo src/main.c)
+target_include_directories(rtos_c_demo PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/include)

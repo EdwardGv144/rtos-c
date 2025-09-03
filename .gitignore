@@ -1,0 +1,56 @@
+# ---- Build directories ----
+/build/
+/out/
+/bin/
+/lib/
+
+# ---- CMake cache ----
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt  # but keep your actual project CMakeLists
+
+# ---- Visual Studio (MSVC) ----
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+*.vcxproj*
+ipch/
+Debug/
+Release/
+x64/
+*.pdb
+*.obj
+*.idb
+*.ilk
+*.aps
+*.ncb
+*.opendb
+
+# ---- VSCode ----
+.vscode/
+*.code-workspace
+
+# ---- CLion / JetBrains ----
+.idea/
+
+# ---- OS crap ----
+.DS_Store
+Thumbs.db
+
+# ---- Logs / temp ----
+*.log
+*.tmp
+*.swp
+
+# ---- Unit test artifacts ----
+Testing/
+CTestTestfile.cmake
+*.gcda
+*.gcno
+*.gcov
